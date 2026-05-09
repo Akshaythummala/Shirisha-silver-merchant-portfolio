@@ -4,32 +4,32 @@ import SectionTitle from '../components/SectionTitle';
 
 const testimonials = [
   {
-    text: "Aryan crafted our complete bridal set and I was in tears when I first saw it. Every stone, every detail was exactly as I had imagined — but a hundred times more beautiful. We will treasure this for generations.",
-    name: "Priya Sharma",
+    text: "Vinod crafted our complete bridal set and I was in tears when I first saw it. Every stone, every detail was exactly as I had imagined — but a hundred times more beautiful. We will treasure this for generations.",
+    name: "Srikanth Kathraji",
     occasion: "Bridal Set, 2023",
     stars: 5,
   },
   {
-    text: "I brought my grandmother's broken necklace to Aryan for restoration. He not only repaired it perfectly but made it stronger and more beautiful than ever. His respect for the original craftsmanship was profound.",
-    name: "Rahul Nair",
+    text: "I brought my grandmother's broken necklace to Vinod for restoration. He not only repaired it perfectly but made it stronger and more beautiful than ever. His respect for the original craftsmanship was profound.",
+    name: "Sanjay Sunkam",
     occasion: "Heritage Restoration, 2022",
     stars: 5,
   },
   {
-    text: "The engagement ring Aryan made for my proposal was perfection itself. My fiancée couldn't stop crying — the pavé setting and the rose gold band were exactly what she had always dreamed of. Thank you, Aryan.",
-    name: "Kabir Mehta",
+    text: "The engagement ring Vinod made for my proposal was perfection itself. My fiancée couldn't stop crying — the pavé setting and the rose gold band were exactly what she had always dreamed of. Thank you, Vinod.",
+    name: "Sampath kammari",
     occasion: "Engagement Ring, 2024",
     stars: 5,
   },
   {
-    text: "I commissioned a custom Kundan necklace for my daughter's wedding. Aryan spent hours discussing every element of the design with me. The finished piece was beyond any expectation I had. A true master.",
-    name: "Savita Agarwal",
+    text: "I commissioned a custom Kundan necklace for my daughter's wedding. Vinod spent hours discussing every element of the design with me. The finished piece was beyond any expectation I had. A true master.",
+    name: "Deepa Rani Muchkur",
     occasion: "Wedding Jewellery, 2023",
     stars: 5,
   },
   {
-    text: "Our family has been coming to Aryan for 15 years. His integrity, craftsmanship, and patience are unmatched. Every year we commission something new, and every year he surpasses the last. An institution.",
-    name: "Vinod Khanna",
+    text: "Our family has been coming to Vinod for 15 years. His integrity, craftsmanship, and patience are unmatched. Every year we commission something new, and every year he surpasses the last. An institution.",
+    name: "Rajasekhar Manchiryala",
     occasion: "Long-time Client",
     stars: 5,
   },
