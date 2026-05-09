@@ -14,7 +14,6 @@ import Process from './sections/Process';
 import Materials from './sections/Materials';
 import Testimonials from './sections/Testimonials';
 import Commission from './sections/Commission';
-import Awards from './sections/Awards';
 import Contact from './sections/Contact';
 import Footer from './sections/Footer';
 
@@ -50,8 +49,6 @@ export default function App() {
             <Testimonials />
             <GoldDivider />
             <Commission />
-            <GoldDivider />
-            <Awards />
             <GoldDivider />
             <Contact />
           </main>
